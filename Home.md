@@ -1,6 +1,10 @@
 Welcome to the plugin.SofaPython3 wiki!
 
-Example implementing a full python runSofa : 
+Features:
+- Data access data 
+- 
+
+Example implementing a full python runSofa: 
 ```python
 #!/usr/bin/python3
 
