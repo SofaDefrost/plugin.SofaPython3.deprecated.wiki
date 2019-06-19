@@ -10,6 +10,7 @@ Expose the base Sofa object to make a scene.
 - implement custom sofa object (ForceField,  Controller) in python [POC]
 - sphinx documentation [WIP]
 
+
 ### The SofaRuntime module:
 
 - access the runtime specific stuff (GUI, GLViewers, runSofa internal status) [POC]
