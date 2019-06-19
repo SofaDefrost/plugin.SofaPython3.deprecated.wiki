@@ -1,10 +1,14 @@
 Welcome to the plugin.SofaPython3 wiki!
 
 Features:
-- BindingEnvironment:  
+- python3 support,
+- SofaPython3 plugins (to have a python3 environment in your scene),   
+- Sofa and SofaRuntime, 
 - binding of BaseObject, BaseNode, Base, BaseData [Done] 
 - copy less API to access BaseData container with numpy
-- 
+- docstring documentation auto-generated from Sphinx
+-  
+
 
 On essaye d'améliorer la doc (auto-complétion dispo dans les éditeurs, docstrings, sphynx / readthedocs
 Nouveaux bindings (amélioration des bindings de Base / BaseObject / Node... bindings de l'AdvancedTimer)
