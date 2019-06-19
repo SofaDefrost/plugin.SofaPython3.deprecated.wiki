@@ -1,0 +1,66 @@
+Welcome to the plugin.SofaPython3 wiki!
+
+Example implementing a full python runSofa : 
+```python
+#!/usr/bin/python3
+
+import sofaenv
+import math
+
+import Sofa
+import SofaRuntime
+from Sofa.Types import Vec3
+
+
+
+class MyC(Sofa.Controller):
+        def __init__(self, *args, **kwargs):
+                Sofa.Controller.__init__(self, *args, **kwargs)
+                self.target = kwargs["target"]
+                
+        def onEvent(self, e):
+                self.target.position.value *= 1.05
+                #print("TT : "+str(self.target.position.value))
+                
+def createScene(root):
+        root.addChild("Child1")
+        print("NODE ==============")
+        print("TYPE: " + str(type(root.Child1)))
+        print("TYPE: " + str(dir(root.Child1)))
+
+        root.addObject("DefaultAnimationLoop")
+        root.addObject("DefaultVisualManagerLoop")
+        root.addObject("MeshObjLoader", name="loader", filename="mesh/Armadillo_simplified.obj")
+        root.addObject("MechanicalObject", name="dofs", template="Rigid3", position=[[0.0,0.0,0.0,1.0,0.0,0.0,1.0]])
+        
+        print("MESH LOADER ================")
+        print("TYPE: " + str(type(root.loader)))
+        print("TYPE: " + str(dir(root.loader)))
+
+
+        root.addObject("OglModel", name="visual", src=root.loader.getLink())
+        root.addObject("RigidMapping", name="mapping", input=root.dofs.getLink(), output=root.visual.getLink())
+        root.addObject("LightManager")
+        root.addObject("SpotLight", position=[-7.0,0.3,20])
+        root.addObject("InteractiveCamera", name="camera")
+        root.addObject(MyC(target=root.dofs))
+        return root
+
+
+if __name__ == "__main__":
+        from backend_pygame import show
+
+        SofaRuntime.importPlugin("SofaAllCommonComponents")
+        scene = createScene(Sofa.Node("root"))
+
+        Sofa.Simulation.init(scene)
+        
+        
+        print("TYPE: "+str(type(Sofa.Core.BaseCamera(scene.camera))))
+        p = show(scene, scene.camera)
+
+        for i in range(10000):        
+                Sofa.Simulation.animate(scene, 0.1)
+
+        p.join()
+```python
