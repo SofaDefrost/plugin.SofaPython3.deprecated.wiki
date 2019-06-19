@@ -7,14 +7,14 @@ Expose the base Sofa object to make a scene.
 - binding of BaseObject, BaseNode, Base, BaseData [DONE] 
 - copy-less API to access the sofa Data containers [WIP] 
 - implement custom sofa object (ForceField,  Controller) in python [POC]
-- sphinx documentation [WIP]
+- docstring with sphinx content [WIP]
 
 Try it: ```python import Sofa```
 
 ### The SofaRuntime python module:
 
 - access the runtime specific stuff (GUI, GLViewers, runSofa internal status) [POC]
-- sphinx documentation [TBD]
+- docstring with sphinx content [TBD]
 
 Try it: ```python import SofaRuntime```
 
