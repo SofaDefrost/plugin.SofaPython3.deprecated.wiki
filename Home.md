@@ -1,14 +1,18 @@
 ## On going features:
 
 ### Execution environement: 
+
 - SofaPython3 is a plugin to include a python3 environment in a Sofa scene [DONE],
 - Sofa and SofaRuntime are the python module that can be imported in any python interpreter (python3, ipython, jupyter)[DONE], 
 
 ### Sofa module: 
+
 Expose the base Sofa object to make a scene. 
-- binding of BaseObject, BaseNode, Base, BaseData [Done] 
+- binding of BaseObject, BaseNode, Base, BaseData [DONE] 
+- copy-less API to access the sofa Data containers [WIP] 
 
 ### SofaRuntime:
+
 - access the runtime specific 
 - copy less API to access BaseData container with numpy
 - docstring documentation auto-generated from Sphinx
