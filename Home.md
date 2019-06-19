@@ -2,7 +2,7 @@
 
 This project is composed of a Sofa plugin to embed a python interpreter into a Sofa based simulation as well as several python modules that exposes the different c++ components used in Sofa. The binding is designed to be idiomatic python3 API with tight integration for numpy.
 
-### The Sofa module: 
+### The Sofa python module:
 
 Expose the base Sofa object to make a scene. 
 - binding of BaseObject, BaseNode, Base, BaseData [DONE] 
@@ -11,7 +11,7 @@ Expose the base Sofa object to make a scene.
 - sphinx documentation [WIP]
 
 
-### The SofaRuntime module:
+### The SofaRuntime python module:
 
 - access the runtime specific stuff (GUI, GLViewers, runSofa internal status) [POC]
 - sphinx documentation [TBD]
