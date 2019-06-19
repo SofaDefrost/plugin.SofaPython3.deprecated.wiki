@@ -2,20 +2,23 @@
 
 This project is composed of a Sofa plugin to embed a python interpreter into a Sofa based simulation as well as several python modules that exposes the different c++ components used in Sofa. The binding is designed to be idiomatic python3 API with tight integration for numpy.
 
-### The Sofa python module:
-### The SofaRuntime python module:
+### The Sofa python module:
 Expose the base Sofa object to make a scene. 
-
 - binding of BaseObject, BaseNode, Base, BaseData [DONE] 
 - copy-less API to access the sofa Data containers [WIP] 
 - implement custom sofa object (ForceField,  Controller) in python [POC]
 - sphinx documentation [WIP]
 
+To have a look
+```python import Sofa```
 
 ### The SofaRuntime python module:
 
 - access the runtime specific stuff (GUI, GLViewers, runSofa internal status) [POC]
 - sphinx documentation [TBD]
+
+To have a look
+```python import SofaRuntime```
 
 ### Developer's environment
 
@@ -27,7 +30,14 @@ Expose the base Sofa object to make a scene.
 ### Execution environment: 
 
 - SofaPython3 is a plugin to include a python3 environment in a Sofa scene [DONE],
+To have a look
+```xmls <RequiredPlugin='SofaPython3'/>``
+
+
 - Sofa and SofaRuntime are the python module that can be imported in any python interpreter (python3, ipython, jupyter)[DONE], 
+To have a look
+```python python3 minimalscene.py```
+
 - Access to Sofa simulation within the MathLab python interpreter [WIP-POC].  
 - Make a full python GUI application (with UI framework like PySide2, pygame) and render an integrated sofa scene in an opengl context [POC]
  
