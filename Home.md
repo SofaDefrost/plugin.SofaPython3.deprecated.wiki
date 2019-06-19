@@ -3,8 +3,9 @@
 This project is composed of a Sofa plugin to embed a python interpreter into a Sofa based simulation as well as several python modules that exposes the different c++ components used in Sofa. The binding is designed to be idiomatic python3 API with tight integration for numpy.
 
 ### The Sofa python module:
-
+### The SofaRuntime python module:
 Expose the base Sofa object to make a scene. 
+
 - binding of BaseObject, BaseNode, Base, BaseData [DONE] 
 - copy-less API to access the sofa Data containers [WIP] 
 - implement custom sofa object (ForceField,  Controller) in python [POC]
