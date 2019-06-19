@@ -9,16 +9,14 @@ Expose the base Sofa object to make a scene.
 - implement custom sofa object (ForceField,  Controller) in python [POC]
 - sphinx documentation [WIP]
 
-To have a look
-```python import Sofa```
+Try it: ```python import Sofa```
 
 ### The SofaRuntime python module:
 
 - access the runtime specific stuff (GUI, GLViewers, runSofa internal status) [POC]
 - sphinx documentation [TBD]
 
-To have a look
-```python import SofaRuntime```
+Try it: ```python import SofaRuntime```
 
 ### Developer's environment
 
@@ -30,13 +28,11 @@ To have a look
 ### Execution environment: 
 
 - SofaPython3 is a plugin to include a python3 environment in a Sofa scene [DONE],
-To have a look
-```xmls <RequiredPlugin='SofaPython3'/>``
+Try it: ```xmls <RequiredPlugin='SofaPython3'/>``
 
 
 - Sofa and SofaRuntime are the python module that can be imported in any python interpreter (python3, ipython, jupyter)[DONE], 
-To have a look
-```python python3 minimalscene.py```
+Try it: ```python python3 minimalscene.py```
 
 - Access to Sofa simulation within the MathLab python interpreter [WIP-POC].  
 - Make a full python GUI application (with UI framework like PySide2, pygame) and render an integrated sofa scene in an opengl context [POC]
