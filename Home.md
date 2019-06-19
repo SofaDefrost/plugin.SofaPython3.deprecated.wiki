@@ -28,7 +28,7 @@ Try it: ```python import SofaRuntime```
 ### Execution environment: 
 
 - SofaPython3 is a plugin to include a python3 environment in a Sofa scene [DONE],
-Try it: ```xmls <RequiredPlugin='SofaPython3'/>``
+Try it: ```xml <RequiredPlugin='SofaPython3'/>``
 
 
 - Sofa and SofaRuntime are the python module that can be imported in any python interpreter (python3, ipython, jupyter)[DONE], 
