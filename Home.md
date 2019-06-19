@@ -1,6 +1,6 @@
 ## On going features:
 
-### Execution environement: 
+### Execution environment: 
 
 - SofaPython3 is a plugin to include a python3 environment in a Sofa scene [DONE],
 - Sofa and SofaRuntime are the python module that can be imported in any python interpreter (python3, ipython, jupyter)[DONE], 
