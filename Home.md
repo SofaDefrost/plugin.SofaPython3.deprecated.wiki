@@ -1,8 +1,17 @@
 Welcome to the plugin.SofaPython3 wiki!
 
 Features:
-- Data access data 
+- BindingEnvironment:  
+- binding of BaseObject, BaseNode, Base, BaseData [Done] 
+- copy less API to access BaseData container with numpy
 - 
+
+On essaye d'améliorer la doc (auto-complétion dispo dans les éditeurs, docstrings, sphynx / readthedocs
+Nouveaux bindings (amélioration des bindings de Base / BaseObject / Node... bindings de l'AdvancedTimer)
+lancement de scènes depuis runSofa, depuis n'importe quel interpréteurs
+Possibilité d'interagir depuis matlab?
+SVP venez donner un coup de main! pleins de choses à faire encore. venez compiler / lancer les tests et donnez votre feedback (manque-t-il des choses dans la doc? des problèmes particuliers?
+TODO: bindings de fonctionalités spécifiques (manipulation de la GUI (runSofa2), lancement d'un environnement graphique en full python, ...
 
 Example implementing a full python runSofa: 
 ```python
